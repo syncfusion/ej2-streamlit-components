@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setuptools.setup(
     name="ej2_streamlit_grids",
-    version="35.1.40",
+    version="36.1.28",
     author="Syncfusion®",
     author_email="info@syncfusion.com",
     description="Streamlit component implementation of Syncfusion® Grid",
@@ -20,7 +20,7 @@ setuptools.setup(
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
-        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Community License",
         "Operating System :: OS Independent",
     ],
     python_requires=">=3.6",
